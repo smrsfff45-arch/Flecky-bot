@@ -1,0 +1,6 @@
+{
+  "name": "FleckyBot",
+  "description": "Purple, black, and white Lifesteal farm bot controller by FleckyLabs with live stats, console, coordinates, bot codes, and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">FleckyBot</string>
+    <string name="brand_subtitle">FleckyLabs • Lifesteal SMP</string>
+    <string name="badge_admin_unlocked">ADMIN</string>
+    <string name="badge_admin_locked">LOCKED</string>
+    <string name="active_bot_label">ACTIVE BOT</string>
+    <string name="bones_unit">BONES</string>
+    <string name="your_bots_header">YOUR BOTS</string>
+    <string name="coordinates_header">COORDINATES</string>
+    <string name="progress_header">PROGRESS</string>
+    <string name="btn_start_bot">Start bot</string>
+    <string name="btn_resume_bot">Resume bot</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_restart_bot">Restart bot</string>
+    <string name="btn_open_console">Open console</string>
+    <string name="btn_how_to_use">How to use</string>
+    <string name="btn_rtp_coords">RTP Coords</string>
+    <string name="console_header">LIVE TERMINAL</string>
+    <string name="console_hint">Enter /command or chat message...</string>
+    <string name="btn_send">Send</string>
+    <string name="add_bot_header">ADD A BOT</string>
+    <string name="btn_add_launch_bot">Add &amp; Launch Bot</string>
+    <string name="admin_panel_header">ADMIN PANEL</string>
+    <string name="settings_header">FLECKYLABS ACTIVATION</string>
+    <string name="toast_saved_applied">Saved and applied.</string>
+</resources>
